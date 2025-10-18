@@ -15,9 +15,9 @@ const NewsCard = ({ news }) => {
     } = news;
 
     return (
-        <div className="card bg-base-100 shadow-md border rounded-xl overflow-hidden">
+        <div className="card bg-base-100 shadow-md rounded-xl overflow-hidden">
             {/* Header */}
-            <div className="flex justify-between items-center px-4 pt-4">
+            <div className="flex justify-between bg-base-200 items-center px-4 pt-4">
                 <div className="flex items-center gap-3">
                     <img
                         src={author.img}
@@ -66,7 +66,7 @@ const NewsCard = ({ news }) => {
             </div>
 
             {/* Footer */}
-            <div className="flex justify-between items-center px-4 pb-4 border-t pt-3 text-sm">
+            <div className="flex justify-between items-center px-4 pb-4 pt-3 text-sm">
                 <div className="flex items-center gap-1 text-yellow-500">
                     {Array.from({ length: 5 }).map((_, i) => (
                         <AiFillStar key={i} className={i < rating.number ? "" : "opacity-30"} />
